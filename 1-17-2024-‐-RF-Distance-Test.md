@@ -1,0 +1,12 @@
+# Test summary
+Tested the signal strength of our [lora](https://reyax.com/products/rylr998/) modules at long distances.
+
+# Methodology
+We put a prototype of the `deployment module` (the same connections just on a breadboard), hooked it up to the stepper motor driver, hooked up the stepper motor and put all of that in a box that some of the leads drove around in a truck. Meanwhile back in the shop another lead sent `PING` commands from the ground station module.
+
+# Results
+We were able to get a response for the `PING` commands up to 950 ft:
+![image](https://github.com/usfsoar/NSL_23-24_PayloadEECS/assets/89555610/eb2f4099-dd1a-442c-b8f6-9c3cbe41cd92)
+
+And then we were able to get a response again when they came around to 689ft:
+![image](https://github.com/usfsoar/NSL_23-24_PayloadEECS/assets/89555610/f5f5b7c6-7463-42ee-9340-c829d0153167)
