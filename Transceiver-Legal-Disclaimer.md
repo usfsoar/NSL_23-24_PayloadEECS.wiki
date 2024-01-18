@@ -1,5 +1,3 @@
-## Transceiver Legal Disclaimer
-
 Certain systems of the Ground Station and the Rocket Recovery systems will utilize an Adafruit RFM96W LoRa Radio Transceiver Breakout, 433 MHz version.
 The product link is the following: https://www.adafruit.com/product/3073
 
