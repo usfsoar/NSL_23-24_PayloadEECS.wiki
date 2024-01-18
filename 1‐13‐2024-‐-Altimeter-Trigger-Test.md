@@ -2,7 +2,7 @@
 - [x] To test the logic in the microcontroller to see how well it responded to the Altimeter module at real world increased height.
 - [x] To test the deployment logic and stepper motor correct functionality.
 
-# Testing methodology
+# Methodology
 We hooked up the BMP390 module to the ESP32S3 on a breadboard, using the exact same pins the final version will use. We hooked that up to the [stepper motor driver](https://www.amazon.com/Stepper-DC9-42V-Subdivision-Controller-MicroStepping/dp/B08SG7L54W/ref=sr_1_6?keywords=tb6600+stepper+motor+driver&sr=8-6) and hooked the stepper motor to that driver
 ```mermaid
 flowchart LR
@@ -17,7 +17,7 @@ We then proceeded to go to the [laurel parking garage](https://maps.app.goo.gl/k
 ## Testing the triggering procedure
 To test the triggering procedure we basically made sure to get a maximum value (by going to the top floor of the parking garage) to simulate getting to `apogee` and then we walked down the stairs to simulate the rocket starting to descend. Our desire is for our code to trigger right after apogee and starting descent.
 
-# Test results
+# Results
 The following altimeter values were recorded at each floor of the parking garage:
 floor | height |
 --- | ---
