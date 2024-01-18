@@ -9,20 +9,22 @@ If short on time just connect the 14v battery directly to the deployment module 
 1. Take out the BMP390 sensor to expose the terminal screws
 2. Unscrew the terminal connected to the ground wire that's directly connected to the buck converter
 3. Remove the ground wire from the deployment module, if cannot ensured proper supervision over that wire just cover it in masking tape
-   ![Gnd deploy module](/Design/5.png)
+![image](https://github.com/usfsoar/NSL_23-24_PayloadEECS/assets/89555610/189fb51d-dfa8-46a5-b6e9-26793288dbba)
+
 4. Plug in the 14v battery to the battery port
 5. Take a multimeter and put the tips on the buck converter. The red tip put it where it says OUT+ and the black tip where it says OUT-
-   ![Multimeter measure image](Design/3.png)
+![image](https://github.com/usfsoar/NSL_23-24_PayloadEECS/assets/89555610/07e7e845-8988-418c-843f-1ae1540754ce)
+
 6. Make sure the output is around 5v (or -5V if the cables are swapped)
 7. If it's around 5V Great Job skip to `step 10`
 8. If it's not around 5V then get a small flathead screwdriver and screw the little potentiometer little by little. Measure with the potentiometer as you go
-   ![Flathead and potentiometer](Design/4.png)
+![image](https://github.com/usfsoar/NSL_23-24_PayloadEECS/assets/89555610/28b12f91-833f-4671-84ce-e31bf2a39ef5)
 9. Stop when you're around 5V (or -5V), put some electrical tape over the potentiometer
 10. Unplug the battery
 11. Plug back in the black cable to the deployment module
 12. Plug back in the BMP390
 13. Plug in the stepper motor to the pins that are on the front of the deployment module, make sure the small metal side is facing up.
-    ![Stepper pins inserted](Design/6.png)
+![image](https://github.com/usfsoar/NSL_23-24_PayloadEECS/assets/89555610/338b76d6-61f4-49ae-ba6c-86311c97b0c8)
 14. `IF` the pins seem to fragile either:
 
     - Add some solder to the pins to increase friction
