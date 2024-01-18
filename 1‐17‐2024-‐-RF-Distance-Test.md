@@ -1,5 +1,5 @@
 # Testing Objective
-To test the signal strength of our [lora](https://reyax.com/products/rylr998/) module at long distances and it's triggering logic for `manual triggering`.
+- [x] To test the signal strength of our [lora](https://reyax.com/products/rylr998/) module at long distances and it's triggering logic for `manual triggering`.
 
 # Methodology
 We put a prototype of the `deployment module` (the same connections just on a breadboard), hooked it up to the stepper motor driver, hooked up the stepper motor and put all of that in a box that some of the leads drove around in a truck. Meanwhile back in the shop another lead sent `PING` commands from the ground station module.
