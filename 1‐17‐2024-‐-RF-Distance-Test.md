@@ -3,6 +3,15 @@
 
 # Methodology
 We put a prototype of the `deployment module` (the same connections just on a breadboard), hooked it up to the stepper motor driver, hooked up the stepper motor and put all of that in a box that some of the leads drove around in a truck. Meanwhile back in the shop another lead sent `PING` commands from the ground station module.
+```mermaid
+flowchart LR
+a[LORA] === E[ESP32S3]
+E === D[TB6600 Stepper Driver]
+B[14v Battery] === D
+B[14v Battery] === C[Buck converter]
+C === E
+D === s[Stepper Motor]
+```
 
 # Results
 We were able to get a response for the `PING` commands up to `950 ft`:
