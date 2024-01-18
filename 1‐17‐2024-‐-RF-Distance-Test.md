@@ -6,9 +6,11 @@ We put a prototype of the `deployment module` (the same connections just on a br
 
 # Results
 We were able to get a response for the `PING` commands up to `950 ft`:
+
 ![image](https://github.com/usfsoar/NSL_23-24_PayloadEECS/assets/89555610/eb2f4099-dd1a-442c-b8f6-9c3cbe41cd92)
 
 When the module was on it's way back it received and replied to the `DEPLOY` command at around `689 ft`
+
 ![image](https://github.com/usfsoar/NSL_23-24_PayloadEECS/assets/89555610/f5f5b7c6-7463-42ee-9340-c829d0153167)
 
 As it was reported apparently the triggering logic did execute correctly when it got in range.
