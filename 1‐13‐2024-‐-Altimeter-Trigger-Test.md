@@ -27,7 +27,9 @@ floor | height |
 4th | -2.8
 5th | 0.3
 
-Based on this values we executed our testing making 0 as a threshold (so that it would only activate past the 5th floor. Our results can be seen in the video below:
+> Based on this values we executed our testing making `0` as a threshold (so that it would only activate past the 5th floor).
+
+Triggering logic results are in the following video:
 
 https://github.com/usfsoar/NSL_23-24_PayloadEECS/assets/89555610/fdfd69be-df8a-44db-a349-adfd432b6527
 
