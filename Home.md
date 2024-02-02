@@ -1,7 +1,7 @@
 ## Payload System
 
-![Payload Design Image](https://github.com/usfsoar/NSL_23-24_PayloadEECS/tree/main/Design/Payload_design_v3.png)
-![Payload Stemnaut details](https://github.com/usfsoar/NSL_23-24_PayloadEECS/tree/main/Design/Payload_stemnaut_details.png)
+![Payload Design Image](https://github.com/usfsoar/NSL_23-24_PayloadEECS/blob/main/Design/Payload_design_v3.png)
+![Payload Stemnaut details](https://github.com/usfsoar/NSL_23-24_PayloadEECS/blob/main/Design/Payload_stemnaut_details.png)
 
 ## Transmitters Table
 Netowrk ID : 5
