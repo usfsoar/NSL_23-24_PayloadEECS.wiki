@@ -64,3 +64,8 @@ void loop() {
 
 https://github.com/usfsoar/NSL_23-24_PayloadEECS/assets/89555610/1d6c52df-959d-4d75-a949-3e41a2340133
 
+
+## NOTES:
+
+From testing we realized the slowest the motor could run without significant vibrations due to our custom `PWM` is a delay of *50ms* for the HIGH and *50ms* for the low. If you were to dramatically increase that ratio of `DelayHigh:DelayLow`, like *500ms* for delay HIGH and *1ms* for delay Low then we could achieve back again max speed.
+
