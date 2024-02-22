@@ -91,7 +91,7 @@ sequenceDiagram
       G->>+D: ALT
       D->>-G: ALT:<INT>
       G->>+D: DPLY:DEPLOY
-      D->>-G: DPLY:DEPLOY+CONF
+      D->>-G: DPLY:DEPLOY+RCV
       G->>+D: DPLY:STATUS
       D->>-G: DPLY:STATUS+<STRING>
       G->>+D: DPLY:STOP
