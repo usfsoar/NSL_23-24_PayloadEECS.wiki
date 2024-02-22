@@ -15,8 +15,14 @@ The flight controller that we will be using for this year's challenge is Lumenie
 
 2- **STM32 Cube Programmer**: You will **only** need this software if you are going to make any changes to the current firmware that I have already set up on the flight controller (ArduPilot). This includes deleting the MCU's memory and firmware, installing new firmware, or installing your own custom made firmware. **Please consult any of the Junior Engineers (Omar or Pavan) or the Team Lead (Alvaro) before making any changes to the flight controller's firmware**. Follow [this link](https://www.st.com/en/development-tools/stm32cubeprog.html?dl=QC5iL6VOrA4xGqS63z7ZLQ%3D%3D%2CfrBlVO4LY3JhRMJpB8mhq8rsYHPFewubSV9FCddpbBFXvU8GEiv01Bb4gNTO0ehc%2FTYdKDU%2FBFBsvBEQYuQTa3aCPMDxnq5UhkPp7SSm%2BouTzwhS7Tt%2BsXO%2B5NsA%2BvZqvpkk0xLhbBnIA4wDEO%2BTJHY%2FTX073Xd9VuyJM3Ruw%2BImu%2B7zVO262uM%2B2Y%2BKGTUvRNHrRf%2BP7%2F5ndulIvyAZgPV8gM1xSrRU6y1vxL8W1X5yS6i3GZlLB1B8SGlxtPCGLQZEOfxfX%2BFJI5mqcqjNzvJfcjnXAiM0kmeJeVtDiI7YSsM8lZg24sLBTJGv6NR7ikSFl5FUgnIh8Oahr%2FVyw9f%2F9i50qrEo0M%2FdpVZdK9EcUWlHKOqUsNY75z8jQitA&mkt_tok=ODU2LVBWUC03MTUAAAGRRPiLONHiE88zgtgx1uQLndxezbCvcOiWK7AQFPLZM7gqmwGKjDcHzbn18EdvgZbNnr2zVoMMNGZSAuYO8Sm7gdRwylpDulefUOSLylSDKA) to download STM32 Cube Programmer.
 ``
-## ArduPilot Firmware set-up on FC:
+## ArduPilot Firmware set-up on FC (skip this to the next section if you don't want to make any changes to the current firmware. Mostly, that's not what you want):
 **This has already been done. The Flight Controller has ArduPilot up and running. This is simply for future reference.** 
 The LUX H7 FC comes with a pre-installed BetaFlight FIrmware on it. The reason we choose to go with ArduPilot Firmware is for the extra features that we would like to have (like the drone self landing feature). To rid you of the hassle of finding the right ArduPilot firmware that we'll need for this project, I uploaded the firmware's file to shared drive. [Click here](https://drive.google.com/drive/folders/1ohIWt2sWFZwBtrNOMrTjKUUfVFa5NUxp?usp=sharing) to access it.
+
 Next, press and hold the bootloader button on the flight controller while connecting the computer to the FC through the data USB C data cable (you will find the bootloader button right next to the USB C port). Once, you've done that, the FC should light up a stable red LED light only (no other LEDs should be working). If not, disconnect the FC and make sure you repeat this process correct again. This will set the FC to DFU mode. For us to make any changes to the FC's MCU, the FC has to be in DFU mode. Otherwise, it won't work. 
+
 After that, launch STM32 Cube Programmer on your computer.
+
+
+## Connecting the FC to Mission Planner and Basic information to know your way around:
+
