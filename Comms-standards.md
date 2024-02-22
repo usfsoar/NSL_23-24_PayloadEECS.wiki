@@ -9,7 +9,7 @@ As it can be seen it already contains overhead data that details who is sending 
 - For non handled cases every module should send back `INVALID:<string>` where the *\<string\>* portion is the unhandled case sent
 - Most commands should specify with a short *prefix* which group their action falls under so that the response can label itself under that action. **Ex:** an altitude request should have a prefix of `ALT:`, so that the response can say `ALT:<value>`.
 - Commands that are too important like `ABORT`, or `PING` do not need to be preceded by anything since it's important for the program to interpret them easily and fast
-- Certain commands that trigger actions inside the modules that may not lead to immediate feedback (**Ex:** `GPS:SINGLE` cannot send back GPS data until the GPS gets a *Fix*), should send back the same command they received with `+RCV` as a postfix. This helps us ensure commands are being received. 
+- Certain commands that trigger actions inside the modules that may not lead to immediate feedback (**Ex:** `GPS:SINGLE` cannot send back GPS data until the GPS gets a *Fix*). These commands should send back the same command they received with `+RCV` as a postfix. This helps us ensure commands are being received. 
   >**Ex:**
   >```mermaid
   >sequenceDiagram
