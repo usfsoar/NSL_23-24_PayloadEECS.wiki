@@ -8,6 +8,6 @@ Netowrk ID : 5
 
 |    **Name**     | **Frequency**                                      | **Channel** |
 | --------------- | -------------------------------------------------- | ------- |
-| Deployment LoRa | 905 MHz                                            |    5    |
-| Drone LoRa      | 905 MHz                                            |    10   |
-| Recovery LoRa   | 442 MHz                                            |    7    |
+| Deployment LoRa | 433 MHz                                            |    5    |
+| Drone LoRa      | 433 MHz                                            |    10   |
+| Recovery LoRa   | 433 MHz                                            |    7    |
