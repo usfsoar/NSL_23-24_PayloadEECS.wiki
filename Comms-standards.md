@@ -57,6 +57,27 @@ sequenceDiagram
       deactivate P
       G->>+P:HEALTH
       P->>-G:HEALTH:<br><bmp status BIT>,<bno status BIT>,<mic status BIT>,<flight controller connection status BIT>
+
+    G->>P: GPS:SINGLE
+    activate P
+    P->>G: GPS:SINGLE+RCV
+    alt GPS Fix
+    P->>G: GPS:<NMEA STRING Val>
+    else No Fix
+    P->>G: GPS:FAIL
+    end
+    deactivate P
+    G->>P: GPS:REPEAT
+    activate P
+    P->>G: GPS:REPEAT+RCV
+    loop Every 1 second
+    alt GPS Fix
+    P->>G: GPS:<NMEA STRING Val>
+    else GPS No Fix
+    P->>G: GPS:FAIL
+    end
+    deactivate P
+    end
       G->>+P: <NON HANDLED CASE>
       P->>-G: INVALID:<STRING>
     end
@@ -125,8 +146,9 @@ sequenceDiagram
     end
     deactivate R
     G->>R: GPS:REPEAT
-    R->>G: GPS:REPEAT+RCV
     activate R
+    R->>G: GPS:REPEAT+RCV
+
     loop Every 1 second
     alt GPS Fix
     R->>G: GPS:<NMEA STRING Val>
