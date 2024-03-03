@@ -33,6 +33,11 @@ sequenceDiagram
     D->>G: AWAKE
     P->>G: AWAKE
     end
+```
+```mermaid
+sequenceDiagram
+participant P as Payload Module<br>(Drone)
+    participant G as Ground Station
     rect rgb(50,100,155)
       note right of P: PAYLOAD
       G->>+P: PING
@@ -81,7 +86,11 @@ sequenceDiagram
       G->>+P: <NON HANDLED CASE>
       P->>-G: INVALID:<STRING>
     end
-
+```
+```mermaid
+sequenceDiagram
+participant D as Deployment Module
+    participant G as Ground Station
     rect rgb(100,150,100)
       note right of D: DEPLOYMENT
       G->>D: PING
@@ -129,7 +138,12 @@ sequenceDiagram
       G->>+D: <NON HANDLED CASE>
       D->>-G: INVALID:<STRING>
     end
+```
 
+```mermaid
+sequenceDiagram
+participant G as Ground Station
+    participant R as Recovery Module
     rect rgb(100, 80, 155)
     note right of G: RECOVERY
     G->>R: PING
