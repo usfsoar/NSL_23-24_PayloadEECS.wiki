@@ -46,10 +46,10 @@ participant P as Payload Module<br>(Drone)
       G->>+P:ABORT
       P->>-G:ABORT+RCV
 
-      G->>+P: JETTISON:LOCK
-      P->>-G: JETTISON:LOCK+RCV
-      G->>+P: JETTISON:UNLOCK
-      P->>-G: JETTISON:UNLOCK+RCV
+      G->>+P: JET:LCK
+      P->>-G: JET:LCK+RCV
+      G->>+P: JET:TRIG
+      P->>-G: JET:TRIG+RCV
       
       G->>+P:STMNT:SINGLE
       P->>-G:STMNT:<ARRAY<<br><accel ARRAY<INT>>,<gyro ARRAY<INT>>,<temp INT>,<sound INT>,<pressure INT><br>>>
