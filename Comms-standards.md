@@ -46,18 +46,18 @@ participant P as Payload Module<br>(Drone)
       G->>+P:ABORT
       P->>-G:ABORT+RCV
 
-      G->>+P: JET:LCK
-      P->>-G: JET:LCK+RCV
-      G->>+P: JET:TRIG
-      P->>-G: JET:TRIG+RCV
+      G->>+P: JETTISON:LCK
+      P->>-G: JETTISON:LCK+RCV
+      G->>+P: JETTISON:TRIGGER
+      P->>-G: JETTISON:TRIGGER+RCV
       
-      G->>+P:STMNT:SINGLE
-      P->>-G:STMNT:<ARRAY<<br><accel ARRAY<INT>>,<gyro ARRAY<INT>>,<temp INT>,<sound INT>,<pressure INT><br>>>
-      G->>P:STMNT:REPEAT
+      G->>+P:STEMNAUT:SINGLE
+      P->>-G:STEMNAUT:<ARRAY<<br><accel ARRAY<INT>>,<gyro ARRAY<INT>>,<temp INT>,<sound INT>,<pressure INT><br>>>
+      G->>P:STEMNAUT:REPEAT
       activate P
-      P->>G:STMNT:REPEAT+RCV
+      P->>G:STEMNAUT:REPEAT+RCV
       loop every 1 second
-        P->>G:STMNT:<ARRAY<<br><accel ARRAY<INT>>,<gyro ARRAY<INT>>,<temp INT>,<sound INT>,<pressure INT><br>>>
+        P->>G:STEMNAUT:<ARRAY<<br><accel ARRAY<INT>>,<gyro ARRAY<INT>>,<temp INT>,<sound INT>,<pressure INT><br>>>
       end
       deactivate P
       G->>+P:HEALTH
