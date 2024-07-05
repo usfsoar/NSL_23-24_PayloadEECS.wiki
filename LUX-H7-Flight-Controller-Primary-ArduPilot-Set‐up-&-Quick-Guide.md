@@ -23,14 +23,14 @@ Next, press and hold the bootloader button on the flight controller while connec
 
 After that, launch STM32 Cube Programmer on your computer and follow the STM32 instructions section provided in [this link](https://ardupilot.org/copter/docs/common-loading-firmware-onto-chibios-only-boards.html) to load the new firmware into the board.
 
-
 ## Connecting the FC to Mission Planner and Basic information to know your way around:
 
 Set Baudrate to 57600 and connect the flight controller. 
 
-**Recommended parameters**
+**Recommended parameters:** You should be able to see these parameters on the Config/Full Parameter List tab after connecting the board.
 
-Go to the army section and set the bitmask to include the battery and GPS. if GPS is too noisy, uncheck it.
-look for the action of what happens when RC signal is lost and set to disable (this will disable checking for RC signal, useful when you're not using an RC controller)
+1- Go to the army section and set the bitmask to include the battery and GPS. if GPS is too noisy, uncheck it.
+
+2- Look for the action of what happens when RC signal is lost and set to disable (this will disable checking for RC signal, useful when you're not using an RC controller)
 
 
