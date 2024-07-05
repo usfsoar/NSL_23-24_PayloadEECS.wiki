@@ -27,10 +27,11 @@ After that, launch STM32 Cube Programmer on your computer and follow the STM32 i
 
 Set Baudrate to 57600 and connect the flight controller. 
 
-**Recommended parameters:** You should be able to see these parameters on the Config/Full Parameter List tab after connecting the board.
+**Recommended parameters:** 
+You should be able to see these parameters on the Config/Full Parameter List tab after connecting the board.
 
-1- Go to the army section and set the bitmask to include the battery and GPS. if GPS is too noisy, uncheck it.
+> * 1- Go to the army section and set the bitmask to include the battery and GPS. if GPS is too noisy, uncheck it.
 
-2- Look for the action of what happens when RC signal is lost and set to disable (this will disable checking for RC signal, useful when you're not using an RC controller)
+> * 2- Look for the action of what happens when RC signal is lost and set to disable (this will disable checking for RC signal, useful when you're not using an RC controller)
 
 
