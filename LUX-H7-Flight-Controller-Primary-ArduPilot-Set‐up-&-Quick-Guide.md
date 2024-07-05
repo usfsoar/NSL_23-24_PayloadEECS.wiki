@@ -17,12 +17,20 @@ The flight controller that we will be using for this year's challenge is Lumenie
 ``
 ## ArduPilot Firmware set-up on FC (skip this to the next section if you don't want to make any changes to the current firmware. Mostly, that's not what you want):
 **This has already been done. The Flight Controller has ArduPilot up and running. This is simply for future reference.** 
-The LUX H7 FC comes with a pre-installed BetaFlight FIrmware on it. The reason we choose to go with ArduPilot Firmware is for the extra features that we would like to have (like the drone self landing feature). To rid you of the hassle of finding the right ArduPilot firmware that we'll need for this project, I uploaded the firmware's file to shared drive. [Click here](https://drive.google.com/drive/folders/1ohIWt2sWFZwBtrNOMrTjKUUfVFa5NUxp?usp=sharing) to access it.
+The LUX H7 FC comes with a pre-installed BetaFlight FIrmware on it. The reason we choose to go with ArduPilot Firmware is for the extra features that we would like to have (like the drone self landing feature). To download the ArduPilot Firmware, you can follow [this link](https://ardupilot.org/copter/docs/common-loading-firmware-onto-chibios-only-boards.html) for instructions. The specific firmware we used can be found [here](https://firmware.ardupilot.org/Copter/) and by following this path: stable/MatekH743/arducopter_with_bl.hex. 
 
 Next, press and hold the bootloader button on the flight controller while connecting the computer to the FC through the data USB C data cable (you will find the bootloader button right next to the USB C port). Once, you've done that, the FC should light up a stable red LED light only (no other LEDs should be working). If not, disconnect the FC and make sure you repeat this process correct again. This will set the FC to DFU mode. For us to make any changes to the FC's MCU, the FC has to be in DFU mode. Otherwise, it won't work. 
 
-After that, launch STM32 Cube Programmer on your computer.
+After that, launch STM32 Cube Programmer on your computer and follow the STM32 instructions section provided in [this link](https://ardupilot.org/copter/docs/common-loading-firmware-onto-chibios-only-boards.html) to load the new firmware into the board.
 
 
 ## Connecting the FC to Mission Planner and Basic information to know your way around:
+
+Set Baudrate to 57600 and connect the flight controller. 
+
+**Recommended parameters**
+
+Go to the army section and set the bitmask to include the battery and GPS. if GPS is too noisy, uncheck it.
+look for the action of what happens when RC signal is lost and set to disable (this will disable checking for RC signal, useful when you're not using an RC controller)
+
 
